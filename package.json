@@ -1,0 +1,17 @@
+{
+  "name": "almeer-xmd",
+  "version": "1.0.0",
+  "main": "connection.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node connection.js"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "@hapi/boom": "^10.0.1",
+    "pino": "^8.17.0"
+  }
+}
